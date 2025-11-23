@@ -1,0 +1,72 @@
+/* Card: 400x351px with horizontal direction
+ * Structure: icon (24px) + padding (16px) + CardBody (302px)
+ * CardBody: 302x188px containing sections with 16px gap */
+
+.figma-mcp-card {
+  width: 400px;
+  height: 351px;
+  border: 1px solid var(--sds-color-border-default-default, #d9d9d9);
+  border-radius: var(--sds-size-radius-200, 4px);
+}
+
+.card-body {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  align-items: flex-start;
+  width: 302px;
+  height: 188px;
+  background-color: white;
+}
+
+/* Shared section styling */
+.card-section {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  width: 100%;
+}
+
+/* Section 1: Description text (secondary color) with bottom border
+ * Contains ~96px height with border */
+.section1 {
+  gap: var(--sds-size-space-200, 8px);
+  padding-bottom: var(--sds-size-space-400, 16px);
+  border-bottom: 1px solid var(--sds-color-border-default-default, #d9d9d9);
+  width: 100%;
+}
+
+.section1 p {
+  color: var(--sds-color-text-default-secondary, #757575);
+  margin: 0;
+  font-family: var(--sds-typography-body-font-family, 'Inter', sans-serif);
+  font-weight: var(--sds-typography-body-font-weight-regular, 400);
+  font-size: var(--sds-typography-body-size-medium, 16px);
+  line-height: 1.4;
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+}
+
+/* Section 2: Release info and tags
+ * Contains label + tags container */
+.section2 {
+  gap: 8px;
+}
+
+.section2-label {
+  color: var(--sds-color-text-default-default, #1e1e1e);
+  margin: 0;
+  font-family: var(--sds-typography-body-font-family, 'Inter', sans-serif);
+  font-weight: var(--sds-typography-body-font-weight-regular, 400);
+  font-size: var(--sds-typography-body-size-medium, 16px);
+  line-height: 1.4;
+  white-space: pre;
+}
+
+/* Tags container: flex row with 10px gap */
+.tags-container {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+  flex-wrap: wrap;
+}
