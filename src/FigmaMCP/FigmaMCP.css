@@ -1,0 +1,34 @@
+/* Card body container */
+.figma-card-body {
+	width: 302px;
+	display: flex;
+	flex-direction: column;
+	gap: 16px;
+	align-items: flex-start;
+	background: #fff;
+	position: relative;
+}
+
+/* Section 1: description */
+.figma-card-section1 {
+	width: 100%;
+	border-bottom: 1px solid #d9d9d9;
+	padding-bottom: 16px;
+	display: flex;
+	flex-direction: column;
+	gap: 8px;
+}
+
+/* Section 2: release info */
+.figma-card-section2 {
+	display: flex;
+	flex-direction: column;
+	gap: 8px;
+	align-items: flex-start;
+}
+
+/* Tags row */
+.figma-card-tags {
+	display: flex;
+	gap: 10px;
+}
