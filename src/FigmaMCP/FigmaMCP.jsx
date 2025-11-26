@@ -1,16 +1,28 @@
-import { } from 'react-aria-components';
-
-import { } from 'compositions';
-import { } from 'primitives';
-import { } from 'icons';
+import { IconEdit } from 'icons';
+import { Card } from 'compositions';
+import { Button, ButtonGroup, TextHeading } from 'primitives';
+import CardBody from './CardBody';
 
 import './FigmaMCP.css';
 
 const FigmaMCP = () => {
   return (
-    <div>  
-        {/* FigmaMCP Component */}
-    </div>
+    <Card
+      className="figma-mcp-card"
+      asset={<IconEdit size="24" />}
+      direction="horizontal"
+      padding="800"
+      align="start"
+      variant="stroke"
+    >
+      <TextHeading>New Feature Deployed</TextHeading>
+      <CardBody />
+      <ButtonGroup align="end">
+        <Button onPress={() => {}} variant="primary">
+          Open Details
+        </Button>
+      </ButtonGroup>
+    </Card>
   );
 }
 
