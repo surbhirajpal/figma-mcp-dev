@@ -1,0 +1,38 @@
+/* Card Body Container */
+.card-body {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sds-size-space-600, 24px);
+  width: 100%;
+}
+
+/* Card Sections */
+.card-section {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sds-size-space-200, 8px);
+  width: 100%;
+}
+
+.section1 {
+  padding-bottom: var(--sds-size-space-400, 16px);
+  border-bottom: 1px solid var(--sds-color-border-default-default, #d9d9d9);
+}
+
+/* Tags Container */
+.tags-container {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+  flex-wrap: wrap;
+}
+
+/* Text color for secondary text */
+.section1 .text-body-base {
+  color: var(--sds-color-text-default-secondary, #757575);
+}
+
+/* Release info text styling */
+.section2 .text-body-small {
+  color: var(--sds-color-text-default-default, #1e1e1e);
+}
