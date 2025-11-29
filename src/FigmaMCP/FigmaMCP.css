@@ -1,0 +1,5 @@
+/* Card section with bottom border */
+.card-section-border {
+  padding-bottom: var(--sds-size-space-400, 16px);
+  border-bottom: 1px solid var(--sds-color-border-default-default, #d9d9d9);
+}
