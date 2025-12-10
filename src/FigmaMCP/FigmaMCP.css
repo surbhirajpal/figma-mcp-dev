@@ -1,0 +1,23 @@
+.card-body {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sds-size-space-400, 16px);
+  width: 100%;
+}
+
+.card-body-section {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sds-size-space-200, 8px);
+}
+
+.card-body-section:first-child {
+  border-bottom: var(--sds-size-stroke-border) solid var(--sds-color-border-default-default);
+  padding-bottom: var(--sds-size-space-400, 16px);
+}
+
+.card-body-tags {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
