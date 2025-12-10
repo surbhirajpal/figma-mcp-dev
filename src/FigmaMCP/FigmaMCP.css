@@ -1,0 +1,47 @@
+.figma-mcp-card {
+  width: 400px;
+  max-width: 100%;
+}
+
+.card-body {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sds-size-space-400, 16px);
+  width: 100%;
+}
+
+.section1 {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sds-size-space-200, 8px);
+  padding-bottom: var(--sds-size-space-400, 16px);
+  border-bottom: 1px solid var(--sds-color-border-default-default, #d9d9d9);
+}
+
+.section1 .text {
+  font-family: var(--sds-typography-body-font-family, 'Inter', sans-serif);
+  font-weight: var(--sds-typography-body-font-weight-regular, 400);
+  font-size: var(--sds-typography-body-size-medium, 16px);
+  line-height: 1.4;
+  color: var(--sds-color-text-default-secondary, #757575);
+}
+
+.section2 {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.section2 .text {
+  font-family: var(--sds-typography-body-font-family, 'Inter', sans-serif);
+  font-weight: var(--sds-typography-body-font-weight-regular, 400);
+  font-size: var(--sds-typography-body-size-medium, 16px);
+  line-height: 1.4;
+  color: var(--sds-color-text-default-default, #1e1e1e);
+}
+
+.tags {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+}
