@@ -1,0 +1,47 @@
+.figma-mcp-container {
+  padding: 2rem;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+/* Additional styling for the card component if needed */
+.figma-mcp-container .card {
+  margin-bottom: 1rem;
+}
+
+/* Card body styling - converted from Figma */
+.cardbody {
+  background-color: white;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  align-items: flex-start;
+  width: 302px;
+  flex: 1;
+}
+
+.cardbody-section1 {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sds-size-space-200, 8px);
+  align-items: flex-start;
+  padding-bottom: var(--sds-size-space-400, 16px);
+  padding-top: 0;
+  padding-left: 0;
+  padding-right: 0;
+  border-bottom: 1px solid var(--sds-color-border-default-default, #d9d9d9);
+  width: 100%;
+}
+
+.cardbody-section2 {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  align-items: flex-start;
+}
+
+.cardbody-tags {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+}
